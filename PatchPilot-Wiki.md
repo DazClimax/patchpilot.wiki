@@ -1,5 +1,3 @@
-# PatchPilot Wiki
-
 Welcome to the PatchPilot wiki.
 
 PatchPilot is a lightweight, self-hosted patch management system for Linux nodes with a pull-based agent model. Agents always initiate the connection to the server, so you do not need SSH fan-out or inbound access to managed guests.
